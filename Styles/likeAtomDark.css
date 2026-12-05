@@ -65,7 +65,7 @@ del {
     --interactive-accent: #4d78cc;
     --tab-text-color-focused-active-current: hsl(219, 79%, 66%);
     --titlebar-background: #22252a;
-    --titlebar-background-focused: #292c33;
+    --titlebar-background-focused: #22252a;
     --background-modifier-form-field: #1b1d22;
     --canvas-background: #292c33;
     --embed-bacground: #1b1d22;
