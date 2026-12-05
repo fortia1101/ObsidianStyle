@@ -5,12 +5,8 @@
 .workspace-tabs.mod-top,
 .mod-macos.is-hidden-frameless:not(.is-popout-window) .sidebar-toggle-button.mod-right,
 .workspace-tabs .workspace-leaf,
-.titlebar,
-.workspace-ribbon.mod-left,
-.workspace-ribbon.mod-left:before,
-body.is-focused .titlebar,
-body.is-focused .workspace-ribbon.mod-left {
-    background-color: #22252a;
+.setting-group .setting-items {
+    background-color: #22252a !important;
 }
 
 .is-focused .workspace-leaf.mod-active .view-header,
