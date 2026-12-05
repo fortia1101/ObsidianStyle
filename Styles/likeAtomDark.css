@@ -60,8 +60,10 @@ del {
 .theme-dark {
     --text-accent: hsl(219, 79%, 66%);
     --color-accent: hsl(219, 79%, 66%);
+    --icon-color-focused: hsl(219, 79%, 66%);
     --interactive-normal: #1b1d22;
     --interactive-accent: #4d78cc;
+    --tab-text-color-focused-active-current: hsl(219, 79%, 66%);
     --titlebar-background: #22252a;
     --titlebar-background-focused: #292c33;
     --background-modifier-form-field: #1b1d22;
